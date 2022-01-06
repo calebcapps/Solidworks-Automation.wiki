@@ -1,4 +1,11 @@
 ## Notes on Macros
+### The Macro recorder
+The macro recorder is an excellent tool to quickly and easily capture simple functions within Solidworks without the need for any coding. While the macro recorder is an excellent tool, it has several key drawbacks:
+1. Can't record certain actions
+2. Can’t implement logic
+3. No way to include user input
+Recorded code is poorly formatted
+***
 ### API Object Model
 * Declaration - e.g. `Dim swApp as Object`
 * Assignment -e.g. `Set swApp - Application.SldWorks`
@@ -20,6 +27,6 @@
     * Parameters
         * `Prompt` - text of the msgbox
         * `VbMsgBoxStyle` - message box style
-
+***
 ## LabelWizard
 * This project is designed to create a nicely formatted label for inscribing or use in 3D printed parts without supports.
