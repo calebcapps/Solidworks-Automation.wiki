@@ -10,6 +10,7 @@ This wiki is used to document both general Solidworks API practices as well as d
 
 All of the available commands for the Solidworks API can be found using the API Help page built directly into Solidworks. The API Help page can be found by clicking _Help_, then _API Help_(see figure 1 below)
 
+
 ## About Solidworks Macros and Add-ins
 Solidworks macros are user-written functions that run within the Solidworks environment. The primary difference between a Solidworks macro and add-in lies in the scope of available functions and integration into Solidworks. Macros created by a user run as a script when prompted by the user and cannot utilize the property manager task pane for user input. In contrast, Solidworks add-ins run internally within Solidworks and can be run just as any other feature within Solidworks.
 
