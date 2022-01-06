@@ -5,6 +5,7 @@ This wiki is used to document both general Solidworks API practices as well as d
 ## Getting Started
 **Resources**
 * Codestack.net - [Getting started: Developing applications with SOLIDWORKS API](https://www.codestack.net/solidworks-api/getting-started/)
+* [xcad.net - getting started with xCAD framework for add-ins](https://xcad.xarial.com/extensions/)
 
 **Learning about API Commands**
 
