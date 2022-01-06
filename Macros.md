@@ -1,4 +1,9 @@
 ## Notes on Macros
+### API Object Model
+* Declaration - e.g. Dim swApp as Object
+* Assignment -e.g. Set swApp - Application.SldWorks
+    * Assignments happen in sub main()
+* Example API call: `swApp.SendMsgToUser "Hello World!"`
 ### Programming
 * Using a `_` character wraps code to next line
 * If returning the return value, parameters are wrapped in `()`, otherwise no parentheses
