@@ -10,6 +10,9 @@ Creating Engraved Labels for 3D parts
 * Extrude Command:
     * Blind to 0.05 depth (shallower is smaller font size is used)
     * Draft: 45 degrees (see figure 1)
+
+![image](https://user-images.githubusercontent.com/96546040/148427156-914a058e-9042-4512-8bea-b32737e48107.png)
+**Figure 1:** Extrude Options
 Notes:
 * Avoid small features on fonts, small dots, and other small features
 * If a dot is required, use an extrude cut and a circle
