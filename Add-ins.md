@@ -15,6 +15,8 @@ Creating Engraved Labels for 3D parts
 
 **Figure 1:** Extrude Options
 
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/Ne4FTeswEdY/0.jpg)](http://www.youtube.com/watch?v=Ne4FTeswEdY "Video Title")
+
 Notes:
 * Avoid small features on fonts, small dots, and other small features
 * If a dot is required, use an extrude cut and a circle
