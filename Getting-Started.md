@@ -1,0 +1,1 @@
+[Getting started: Developing applications with SOLIDWORKS API](https://www.codestack.net/solidworks-api/getting-started/)
